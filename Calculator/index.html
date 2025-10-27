@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="icon" href="icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playwrite+PL:wght@100..400&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <h2>Welcome To My Calculator📱</h2>
+    </div>
+    <form class="Calculator">
+      <div class="form-group">
+        <input type="text" />
+      </div>
+      <div class="form-group">
+        <button type="button" onclick="addvalue('%')">%</button>
+        <button type="button" onclick="clearval()">C</button>
+        <button type="button" onclick="deleteval()">DEL</button>
+        <button type="button" onclick="addvalue('/')">/</button>
+      </div>
+      <div class="form-group">
+        <button type="button" onclick="addvalue('9')">9</button>
+        <button type="button" onclick="addvalue('8')">8</button>
+        <button type="button" onclick="addvalue('7')">7</button>
+        <button type="button" onclick="addvalue('*')">X</button>
+      </div>
+      <div class="form-group">
+        <button type="button" onclick="addvalue('4')">4</button>
+        <button type="button" onclick="addvalue('5')">5</button>
+        <button type="button" onclick="addvalue('6')">6</button>
+        <button type="button" onclick="addvalue('-')">_</button>
+      </div>
+      <div class="form-group">
+        <button type="button" onclick="addvalue('1')">1</button>
+        <button type="button" onclick="addvalue('2')">2</button>
+        <button type="button" onclick="addvalue('3')">3</button>
+        <button type="button" onclick="addvalue('+')">+</button>
+      </div>
+      <div class="form-group">
+        <button type="button" onclick="addvalue('00')">00</button>
+        <button type="button" onclick="addvalue('0')">0</button>
+        <button type="button" onclick="addvalue('.')">.</button>
+        <button type="button" onclick="equalto()" class="eql">=</button>
+      </div>
+    </form>
+
+    <script src="index.js"></script>
+  </body>
+</html>

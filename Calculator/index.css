@@ -1,0 +1,65 @@
+
+
+*{
+    background-color: lightgreen;
+    width: 100%;
+    
+}
+
+.Calculator{
+    width: 25vw;
+    height: 70vh;
+    border: 2px solid rgb(108, 105, 105);
+    margin: auto;
+    position: relative;
+    top: 60px;
+    display: grid;
+    gap: 5px;
+    padding: 20px;
+    background: white;
+}
+.container{
+    position: relative;
+    left: 550px;
+    top: 35px;
+     font-family: "Playwrite PL", cursive;
+}
+.Calculator>.form-group{
+    display: flex;
+    justify-content: space-between;
+    gap: 6px;
+    background: white;
+}
+.Calculator>.form-group>button{
+    width: 25%;
+    font-weight: 200;
+    font-size: 20px;
+    border: none;
+    background-color: #e2e2e2;
+    border-radius: 5px;
+}
+.Calculator>.form-group>.eql{
+    background-color: rgb(46, 46, 141);
+    font-size: 35px;
+}
+.Calculator>.form-group>.eql:hover{
+        background-color: rgb(54, 54, 200);
+
+}
+.Calculator>.form-group>button:hover{
+    background-color: rgb(187, 182, 182);
+    border: none;
+    cursor: pointer;
+}
+.Calculator>.form-group>input{
+    width: 100%;
+    font-size: 35px;
+    text-align: end;
+    outline: none;
+    position: relative;
+    bottom: 7px;
+    border-radius: 5px;
+    background-color: #fff;
+    padding-right: 10px;
+     font-family: "Playwrite PL", cursive;
+}
